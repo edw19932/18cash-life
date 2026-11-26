@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人生就是要拼</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+    background: radial-gradient(
+        ellipse at center,
+        #30205b 0%,
+        #10152e 45%,
+        #050810 100%
+    );
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 25px;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(34px, 8vw, 68px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-shadow: 0 0 25px #8965ff;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: clamp(14px, 3.5vw, 22px);
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #b6a4ff;
+    margin-bottom: 45px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    padding: 7px;
+    border: 2px solid #8975ff;
+    border-radius: 50px;
+    background: #101426;
+    text-decoration: none;
+    color: white;
+    animation: glow 2s infinite alternate;
+    transition: transform 0.2s;
+}
+
+.search-box:hover {
+    transform: scale(1.03);
+}
+
+.search-icon {
+    width: 23px;
+    height: 23px;
+    margin: 0 14px;
+    flex-shrink: 0;
+    color: #b8b8cf;
+}
+
+.domain {
+    flex: 1;
+    text-align: left;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.search-button {
+    padding: 15px 23px;
+    border-radius: 40px;
+    background: linear-gradient(
+        90deg,
+        #ad85ff,
+        #38bdf8
+    );
+    color: #080b19;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 12px #7655ff66;
+    }
+    to {
+        box-shadow: 0 0 30px #7655ffaa;
+    }
+}
+
+@media (max-width: 400px) {
+    .domain {
+        font-size: 18px;
+    }
+
+    .search-button {
+        padding: 13px 18px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .search-box {
+        animation: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>人生就是要拼</h1>
+
+    <h2>LIFE IS ALL ABOUT THE GRIND.</h2>
+
+    <a href="https://18cash.city"
+       class="search-box"
+       aria-label="Visit 18cash.city">
+
+        <svg class="search-icon"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2">
+            <circle cx="10" cy="10" r="7"/>
+            <path d="M15 15L22 22"/>
+        </svg>
+
+        <span class="domain">18cash.city</span>
+
+        <span class="search-button">SEARCH</span>
+
+    </a>
+
+</div>
+
+</body>
+</html>
